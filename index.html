@@ -38,10 +38,6 @@
       background: #f472b6;
     }
 
-    .tag-quantization {
-      background: #22d3ee;
-    }
-
     .tag-release {
       background: #34d399;
     }
@@ -54,24 +50,16 @@
       background: #64748b;
     }
 
-    .tag-context {
-      background: #f97316;
-    }
-
     .tag-training {
       background: #ef4444;
     }
 
-    .tag-reasoning {
+    .tag-post-train {
       background: #3b82f6;
     }
 
     .tag-dataset {
       background: #059669;
-    }
-
-    .tag-agents {
-      background: #7c3aed;
     }
 
     /* Tag filter section */
@@ -174,9 +162,6 @@
   <!-- Place this tag in your head or just before your close body tag. -->
   <script async defer src="https://buttons.github.io/buttons.js"></script>
 
-  <!-- Twitter embed script -->
-  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-
   <title>Xin Dong</title>
   <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
   <link rel="icon" href="images/favicon.ico" type="image/x-icon">
@@ -246,7 +231,7 @@
     <hr>
 
     <div class="news">
-      <h2>News</h2>
+      <h2>News (not new)</h2>
       <ul>
         <li><span>Aug 2025</span> &raquo; We released a new serial of <a target="_blank"
             href="https://huggingface.co/collections/nvidia/nvidia-nemotron-689f6d6e6ead8e77dd641615">NVIDIA
@@ -387,38 +372,7 @@
 
 
     <div class="papers">
-      <h2>Projects</h2>
-
-      <div class="twitter-section-wrapper">
-        <div class="twitter-header" onclick="toggleTwitterSection()">
-          <span class="triangle-icon expanded" id="twitter-triangle">▶</span>
-          <span class="twitter-title">Social Media Highlights</span>
-        </div>
-
-        <div class="twitter-section" id="twitter-content" style="display: block;">
-          <div class="row my-3">
-            <div class="col-lg-4">
-              <div class="twitter-embed-container" data-tweet-url="https://x.com/NVIDIAAIDev/status/1860042391673274386"
-                data-height="300"></div>
-            </div>
-            <!-- <div class="col-lg-4">
-            <div class="twitter-embed-container" data-tweet-url="https://x.com/reach_vb/status/1861492854293459423" data-height="300"></div>
-          </div> -->
-            <div class="col-lg-4">
-              <div class="twitter-embed-container" data-tweet-url="https://x.com/natolambert/status/1929522764353794523"
-                data-height="300"></div>
-            </div>
-            <!-- <div class="col-lg-4">
-              <div class="twitter-embed-container"
-                data-tweet-url="https://x.com/SimonXinDong/status/1949638757810135137" data-height="300"></div>
-            </div> -->
-            <div class="col-lg-4">
-              <div class="twitter-embed-container" data-tweet-url="https://x.com/NVIDIAAIDev/status/2008685613378400683"
-                data-height="300"></div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <h2>Publications</h2>
 
       <!-- Tag Filter Section -->
       <div class="tag-filter-section">
@@ -427,13 +381,10 @@
           <span class="filter-tag clear-filter" data-tag="all">All Papers</span>
           <span class="filter-tag tag-llm" data-tag="llm">LLM</span>
           <span class="filter-tag tag-architecture" data-tag="architecture">Architecture</span>
-          <span class="filter-tag tag-reasoning" data-tag="reasoning">Reasoning</span>
+          <span class="filter-tag tag-post-train" data-tag="post-train">Post-train</span>
           <span class="filter-tag tag-dataset" data-tag="dataset">Dataset</span>
-          <span class="filter-tag tag-agents" data-tag="agents">Agents</span>
           <span class="filter-tag tag-release" data-tag="release">Release</span>
-          <span class="filter-tag tag-context" data-tag="context">Context</span>
           <span class="filter-tag tag-efficiency" data-tag="efficiency">Efficiency</span>
-          <span class="filter-tag tag-quantization" data-tag="quantization">Quantization</span>
           <span class="filter-tag tag-cv" data-tag="cv">Vision</span>
           <!-- <span class="filter-tag tag-training" data-tag="training">Training</span> -->
         </div>
@@ -457,7 +408,7 @@
               Xingyu Zhu*, Pu (Luke) Yi*, Ziheng Cheng*, Ang Lv*, Jing Liu, Lexing Ying, Yiyuan Ma,
               <b>Xin Dong</b>
             </div>
-            <div class="paper-authors"><b>*: Equal Contribution</b></div>
+            <div class="paper-authors">*: Equal Contribution</div>
             <div>
               <a target="_blank" href="https://arxiv.org/abs/2609.36322">[PDF]</a>
               <a target="_blank" href="https://github.com/UltimateJupiter/Periodic-Weak-Spots">[Code]</a>
@@ -486,7 +437,7 @@
               Jingyu Liu*, <b>Xin Dong*<sup>†</sup></b>, Zhifan Ye, Rishabh Mehta, Yonggan Fu, Vartika Singh, Jan Kautz,
               Ce Zhang, Pavlo Molchanov
             </div>
-            <div class="paper-authors"><b>*: Equal Contribution, <sup>†</sup>: Project Lead </b></div>
+            <div class="paper-authors">*: Equal Contribution, <sup>†</sup>: Project Lead</div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2511.08923">[PDF]</a>
               <!-- <a target="_blank" href="https://huggingface.co/collections/nvidia/hymba-673c35516c12c4b98b5e845f">[HF]</a>
@@ -533,7 +484,7 @@
               Shih-Yang Liu, Matthijs Van Keirsbilck, Min-Hung Chen, Yoshi Suhara, Yingyan (Celine) Lin, Jan Kautz,
               Pavlo Molchanov
             </div>
-            <div class="paper-authors"><b>*: Equal Contribution</b></div>
+            <div class="paper-authors">*: Equal Contribution</div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2411.13676">[PDF]</a>
               <a target="_blank"
@@ -597,7 +548,7 @@
       </div>
 
 
-      <div class="row my-3 paper-item" data-tags="llm,reasoning">
+      <div class="row my-3 paper-item" data-tags="llm,post-train">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;" src="images/gdpo.jpeg"
@@ -608,7 +559,7 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-reasoning">Reasoning</span>
+              <span class="paper-tag tag-post-train">Post-train</span>
               GDPO: Group Reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization
             </div>
             <div class="paper-conference">International Conference on Machine Learning (<a href="https://icml.cc/">ICML
@@ -617,7 +568,7 @@
               Shih-Yang Liu, <b>Xin Dong<sup>†</sup></b>, Ximing Lu, Shizhe Diao, Peter Belcak, Mingjie Liu, Min-Hung
               Chen, Hongxu Yin, Yu-Chiang Frank Wang, Kwang-Ting Cheng, Yejin Choi, Jan Kautz, Pavlo Molchanov
             </div>
-            <div class="paper-authors"><b>†: Project Lead</b></div>
+            <div class="paper-authors">†: Project Lead</div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2601.05242">[PDF]</a>
               <a target="_blank" href="https://github.com/NVlabs/GDPO">[Code]</a>
@@ -644,7 +595,7 @@
       </div>
 
 
-      <div class="row my-3 paper-item" data-tags="llm,reasoning">
+      <div class="row my-3 paper-item" data-tags="llm,post-train">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;"
@@ -655,7 +606,7 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-reasoning">Reasoning</span>
+              <span class="paper-tag tag-post-train">Post-train</span>
               DLER: Doing Length pEnalty Right - Incentivizing More Intelligence per Token via Reinforcement Learning
             </div>
             <!-- <div class="paper-conference">International Conference on Learning Representations (<a href="https://iclr.cc/">ICLR 2025 Spotlight</a>)</div> -->
@@ -663,7 +614,7 @@
               Shih-Yang Liu, <b>Xin Dong<sup>†</sup></b>, Ximing Lu, Shizhe Diao, Mingjie Liu, Min-Hung Chen, Hongxu
               Yin, Yu-Chiang Frank Wang, Kwang-Ting Cheng, Yejin Choi, Jan Kautz, Pavlo Molchanov
             </div>
-            <div class="paper-authors"><b>†: Project Lead</b></div>
+            <div class="paper-authors">†: Project Lead</div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2510.15110">[PDF]</a>
               <a target="_blank"
@@ -682,7 +633,7 @@
         </div>
       </div>
 
-      <div class="row my-3 paper-item" data-tags="llm,agents">
+      <div class="row my-3 paper-item" data-tags="llm,post-train">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;"
@@ -693,7 +644,7 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-agents">Agents</span>
+              <span class="paper-tag tag-post-train">Post-train</span>
               ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration
             </div>
             <div class="paper-conference">International Conference on Machine Learning (<a href="https://icml.cc/">ICML
@@ -759,7 +710,7 @@
         </div>
       </div>
 
-      <div class="row my-3 paper-item" data-tags="llm,reasoning">
+      <div class="row my-3 paper-item" data-tags="llm,post-train">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;" src="images/prorl.jpeg"
@@ -770,7 +721,7 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-reasoning">Reasoning</span>
+              <span class="paper-tag tag-post-train">Post-train</span>
               ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models
             </div>
             <div class="paper-conference">Neural Information Processing Systems (<a href="https://neurips.cc/">NeurIPS
@@ -795,7 +746,7 @@
         </div>
       </div>
 
-      <div class="row my-3 paper-item" data-tags="llm,reasoning">
+      <div class="row my-3 paper-item" data-tags="llm,post-train">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;" src="images/qurl.png"
@@ -806,7 +757,7 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-reasoning">Reasoning</span>
+              <span class="paper-tag tag-post-train">Post-train</span>
               QuRL: Low-Precision Reinforcement Learning for Efficient Reasoning
             </div>
             <div class="paper-conference">International Conference on Learning Representations (<a
@@ -855,7 +806,7 @@
               Yashaswi Karnati, Lucas Liebenwein, Hannah Zhang, Nikolaus Binder, Maksim Khadkevich,
               Alexander Keller, Jan Kautz, Yingyan (Celine) Lin, Pavlo Molchanov
             </div>
-            <div class="paper-authors"><b>*: Equal Contribution</b></div>
+            <div class="paper-authors">*: Equal Contribution</div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2511.18890">[PDF]</a>
               <a target="_blank" href="https://huggingface.co/nvidia/Nemotron-Flash-3B-Instruct">[HF]</a>
@@ -883,7 +834,7 @@
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
               <span class="paper-tag tag-release">Release</span>
-              Nemotron Nano 2
+              NVIDIA Nemotron V2
             </div>
             <!-- <div class="paper-conference">International Conference on Learning Representations (<a href="https://iclr.cc/">ICLR 2025</a>)</div> -->
             <div class="paper-authors">
@@ -927,7 +878,7 @@
               Fonggan Fu*, Lexington Whalen*, Zhifan Ye, <b>Xin Dong</b>, Shizhe Diao, Jingyu Liu, Chengyue Wu, Hao
               Zhang, Enze Xie, Song Han, Maksim Khadkevich, Jan Kautz, Yingyan (Celine) Lin, Pavlo Molchanov
             </div>
-            <div class="paper-authors"><b>*: Equal Contribution</b></div>
+            <div class="paper-authors">*: Equal Contribution</div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2512.14067">[PDF]</a>
               <!-- <a target="_blank"
@@ -943,7 +894,7 @@
         </div>
       </div>
 
-      <div class="row my-3 paper-item" data-tags="llm,agents">
+      <div class="row my-3 paper-item" data-tags="llm,post-train">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;"
@@ -954,7 +905,7 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-agents">Agents</span>
+              <span class="paper-tag tag-post-train">Post-train</span>
               Position Paper:Small Language Models are the Future of Agentic AI
             </div>
             <!-- <div class="paper-conference">International Conference on Learning Representations (<a href="https://iclr.cc/">ICLR 2025</a>)</div> -->
@@ -980,7 +931,7 @@
 
 
 
-      <div class="row my-3 paper-item" data-tags="llm,context">
+      <div class="row my-3 paper-item" data-tags="llm">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" style="max-height:130px!important;max-width:195px!important;"
@@ -991,7 +942,6 @@
           <div class="paper-text">
             <div class="paper-title">
               <span class="paper-tag tag-llm">LLM</span>
-              <span class="paper-tag tag-context">Context</span>
               Unraveling the Mechanics of Learning-Based Demonstration Selection for In-Context Learning
             </div>
             <div class="paper-conference">Annual Meeting of the Association for Computational Linguistics (<a
@@ -1114,7 +1064,7 @@
               Gintare Karolina Dziugaite
             </div>
             <div class="paper-authors">
-              (<b>*: equal contribution</b>)
+              (*: equal contribution)
             </div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/2310.04680.pdf">[PDF]</a>
@@ -1425,7 +1375,7 @@
 
 
       <!--ClipBERT-->
-      <div class="row my-3 paper-item" data-tags="quantization,efficiency">
+      <div class="row my-3 paper-item" data-tags="efficiency">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" src="images/mixmix.png" alt="VL-T5">
@@ -1434,7 +1384,6 @@
         <div class="col-lg-9">
           <div class="paper-text">
             <div class="paper-title">
-              <span class="paper-tag tag-quantization">Quantization</span>
               <span class="paper-tag tag-efficiency">Efficiency</span>
               MixMix: All You Need for Data-Free Compression Are Feature and Data Mixing
               <!-- <span class="text-red">(Oral)</span> -->
@@ -1459,7 +1408,7 @@
 
 
       <!--MART-->
-      <div class="row mb-3 paper-item" data-tags="quantization">
+      <div class="row mb-3 paper-item" data-tags="efficiency">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" src="images/apot.png" alt="MART">
@@ -1469,7 +1418,7 @@
         <div class="col-lg-9">
           <div class="paper-text">
             <div class="paper-title">
-              <span class="paper-tag tag-quantization">Quantization</span>
+              <span class="paper-tag tag-efficiency">Efficiency</span>
               Additive Powers-of-Two Quantization: A Non-uniform Discretization for Neural Networks
             </div>
             <div class="paper-conference">International Conference on Learning Representations (<a
@@ -1478,7 +1427,7 @@
               Yuhang Li*, <b>Xin Dong*</b>, Wei Wang
             </div>
             <div class="paper-authors">
-              (<b>*: equal contribution</b>)
+              (*: equal contribution)
             </div>
             <div>
               <a href="https://arxiv.org/pdf/1909.13144.pdf">[PDF]</a>
@@ -1495,7 +1444,7 @@
 
 
       <!--TVQA PLUS-->
-      <div class="row mb-3 paper-item" data-tags="quantization">
+      <div class="row mb-3 paper-item" data-tags="efficiency">
         <div class="col-lg-3">
           <div class="paper-img-wrapper">
             <img class="paper-img" src="images/rtn.png" alt="TVQA PLUS">
@@ -1504,7 +1453,7 @@
         <div class="col-lg-9">
           <div class="paper-text">
             <div class="paper-title">
-              <span class="paper-tag tag-quantization">Quantization</span>
+              <span class="paper-tag tag-efficiency">Efficiency</span>
               RTN: Reparameterized Ternary Network
             </div>
             <div class="paper-conference">The Thirty-Fourth AAAI Conference on Artificial Intelligence (<a
@@ -1513,7 +1462,7 @@
               Yuhang Li*, <b>Xin Dong*</b>, Sai Qian Zhang, HaoliBai, Yuanpeng Chen, Wei Wang
             </div>
             <div class="paper-authors">
-              (<b>*: equal contribution</b>)
+              (*: equal contribution)
             </div>
             <div>
               <a href="https://arxiv.org/pdf/1912.02057.pdf">[PDF]</a>
@@ -1583,7 +1532,7 @@
               Yinghao Xu*, <b>Xin Dong*</b>, Yudian Li, Hao Su
             </div>
             <div class="paper-authors">
-              (<b>*: equal contribution</b>)
+              (*: equal contribution)
             </div>
             <div>
               <a target="_blank" href="https://arxiv.org/pdf/1812.04210.pdf">[PDF]</a>
@@ -1783,100 +1732,6 @@
   </div>
 
   <script>
-    // Twitter Auto-Embed Script
-    document.addEventListener('DOMContentLoaded', function () {
-
-      // Function to embed tweets automatically
-      function embedTweets() {
-        const containers = document.querySelectorAll('.twitter-embed-container');
-
-        containers.forEach(container => {
-          const tweetUrl = container.getAttribute('data-tweet-url');
-          const height = container.getAttribute('data-height');
-
-          if (tweetUrl && !container.hasChildNodes()) {
-            // Set container height if specified
-            if (height) {
-              container.style.height = height + 'px';
-            }
-
-            // Extract tweet ID from URL - handle both twitter.com and x.com
-            const tweetId = tweetUrl.match(/(?:twitter\.com|x\.com)\/\w+\/status\/(\d+)/)?.[1];
-            if (tweetId) {
-              // Create blockquote element for Twitter embed
-              const blockquote = document.createElement('blockquote');
-              blockquote.className = 'twitter-tweet';
-              blockquote.setAttribute('data-theme', 'light');
-              blockquote.setAttribute('data-width', '100%');
-              blockquote.setAttribute('data-dnt', 'true');
-              blockquote.setAttribute('data-conversation', 'none'); // Hide replies
-
-              const link = document.createElement('a');
-              // Convert x.com URLs to twitter.com for compatibility
-              const twitterUrl = tweetUrl.replace('x.com', 'twitter.com');
-              link.href = twitterUrl;
-              link.textContent = 'View tweet';
-
-              blockquote.appendChild(link);
-              container.appendChild(blockquote);
-            }
-          }
-        });
-
-        // Load Twitter widgets with retry mechanism
-        function loadTwitterWidgets() {
-          if (window.twttr && window.twttr.widgets) {
-            window.twttr.widgets.load();
-          } else {
-            // Retry after a short delay
-            setTimeout(loadTwitterWidgets, 500);
-          }
-        }
-
-        loadTwitterWidgets();
-      }
-
-      // Wait for Twitter script to load
-      function waitForTwitter() {
-        if (window.twttr) {
-          embedTweets();
-        } else {
-          setTimeout(waitForTwitter, 100);
-        }
-      }
-
-      // Start the process
-      waitForTwitter();
-
-      // Also run on window load as backup
-      window.addEventListener('load', function () {
-        setTimeout(embedTweets, 2000);
-      });
-    });
-
-    // Twitter Section Toggle Function
-    function toggleTwitterSection() {
-      const content = document.getElementById('twitter-content');
-      const triangle = document.getElementById('twitter-triangle');
-
-      if (content.style.display === 'none') {
-        content.style.display = 'block';
-        triangle.classList.add('expanded');
-
-        // Load tweets when section is expanded
-        setTimeout(() => {
-          if (window.twttr && window.twttr.widgets) {
-            window.twttr.widgets.load();
-          }
-        }, 100);
-      } else {
-        content.style.display = 'none';
-        triangle.classList.remove('expanded');
-      }
-    }
-  </script>
-
-  <script>
     // Paper hover effect using vanilla JavaScript
     document.addEventListener('DOMContentLoaded', function () {
       const paperItems = document.querySelectorAll('.paper-item');
@@ -2060,14 +1915,11 @@
         const formattedNames = {
           'Cv': 'Vision',
           'Llm': 'LLM',
-          'Quantization': 'Quantization',
           'Architecture': 'Architecture',
-          'Reasoning': 'Reasoning',
+          'Post-train': 'Post-train',
           'Dataset': 'Dataset',
-          'Agents': 'Agents',
           'Efficiency': 'Efficiency',
           'Release': 'Release',
-          'Context': 'Context',
           'Training': 'Training'
         };
         return formattedNames[tagName] || tagName;
